@@ -1,0 +1,6 @@
+@pablank_HostAddress = http://localhost:5017
+
+GET {{pablank_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
